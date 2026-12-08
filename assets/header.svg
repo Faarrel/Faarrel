@@ -1,59 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Faarrel. Graphic Designer, Character Animator, Discord Server Architect and Fullstack Developer.">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="380" viewBox="0 0 840 380" role="img" aria-label="Hey there, I'm Faarrel. Graphic Designer, Character Animator, Discord Server Architect and Fullstack Developer.">
   <style>
-    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
-    .in { animation: rise .8s cubic-bezier(.2,.7,.2,1) backwards; }
-
-    @keyframes slide { to { transform: translateX(-1020.6px); } }
-    .marq { animation: slide 36s linear infinite; }
-    @keyframes sweep {
-      0%   { transform: translateX(0);     opacity: 0; }
-      12%  { opacity: 1; }
-      70%  { opacity: 1; }
-      85%  { transform: translateX(928px); opacity: 0; }
-      100% { transform: translateX(928px); opacity: 0; }
-    }
-    .sweep { animation: sweep 7s ease-in-out 1.2s infinite; opacity: 0; }
-    @media (prefers-reduced-motion: reduce) {
-      .in, .card, .marq, .sweep, .scan { animation: none !important; }
-      .f { display: none; }
-    }
-
+    .sans { font-family: Poppins, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .disp { font-family: Montserrat, Poppins, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .in { animation: rise .9s cubic-bezier(.2,.7,.2,1) backwards; }
+    @keyframes slide { to { transform: translateX(-1015px); } }
+    .marq { animation: slide 32s linear infinite; }
+    @keyframes glow { 0%,100% { opacity: .7; } 50% { opacity: 1; } }
+    .glow { animation: glow 6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .in, .marq, .glow { animation: none !important; } }
   </style>
   <defs>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity="0.07"/>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse" x="-1" y="-1">
+      <path d="M42 0H0V42" fill="none" stroke="#FFFFFF" stroke-opacity="0.04"/>
     </pattern>
-    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#121212" stop-opacity="1"/>
-      <stop offset="0.55" stop-color="#121212" stop-opacity="0.2"/>
-      <stop offset="1" stop-color="#121212" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="sweepG" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.55"/>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.06"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
-    </linearGradient>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+      <stop offset="0.45" stop-color="#121212" stop-opacity="0"/>
+      <stop offset="1" stop-color="#121212" stop-opacity="1"/>
+    </radialGradient>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#121212" stop-opacity="1"/>
-      <stop offset="0.06" stop-color="#121212" stop-opacity="0"/>
-      <stop offset="0.94" stop-color="#121212" stop-opacity="0"/>
+      <stop offset="0.12" stop-color="#121212" stop-opacity="0"/>
+      <stop offset="0.88" stop-color="#121212" stop-opacity="0"/>
       <stop offset="1" stop-color="#121212" stop-opacity="1"/>
     </linearGradient>
-    <clipPath id="tick"><rect x="56" y="254" width="1088" height="32"/></clipPath>
+    <clipPath id="card"><rect x="1" y="1" width="838" height="378" rx="27"/></clipPath>
+    <clipPath id="tick"><rect x="28" y="318" width="784" height="40"/></clipPath>
+    <g id="seq" class="sans" font-size="12" font-weight="700" letter-spacing="2.6" fill="#F4F4F5">
+      <text x="0" y="344" textLength="151" lengthAdjust="spacing">GRAPHIC DESIGN</text>
+      <path d="M178 334 Q178 339 183 339 Q178 339 178 344 Q178 339 173 339 Q178 339 178 334Z" fill="#71717A"/>
+      <text x="205" y="344" textLength="205" lengthAdjust="spacing">CHARACTER ANIMATION</text>
+      <path d="M437 334 Q437 339 442 339 Q437 339 437 344 Q437 339 432 339 Q437 339 437 334Z" fill="#71717A"/>
+      <text x="464" y="344" textLength="216" lengthAdjust="spacing">DISCORD ARCHITECTURE</text>
+      <path d="M707 334 Q707 339 712 339 Q707 339 707 344 Q707 339 702 339 Q707 339 707 334Z" fill="#71717A"/>
+      <text x="734" y="344" textLength="227" lengthAdjust="spacing">FULLSTACK DEVELOPMENT</text>
+      <path d="M988 334 Q988 339 993 339 Q988 339 988 344 Q988 339 983 339 Q988 339 988 334Z" fill="#71717A"/>
+    </g>
   </defs>
 
-  <rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="#121212" stroke="#2A2A2E"/>
-  <rect x="1" y="1" width="1198" height="298" rx="17" fill="url(#dots)"/>
-  <rect x="1" y="1" width="1198" height="298" rx="17" fill="url(#fade)"/>
+  <rect x="0.5" y="0.5" width="839" height="379" rx="27.5" fill="#121212" stroke="#27272A"/>
+  <g clip-path="url(#card)">
+    <rect width="840" height="380" fill="url(#grid)"/>
+    <ellipse class="glow" cx="420" cy="200" rx="360" ry="150" fill="url(#halo)"/>
+    <rect width="840" height="380" fill="url(#vignette)"/>
+  </g>
 
-  <text class="in" style="animation-delay:.05s" x="56" y="64" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14" fill="#8E8E93">faarrel.my.id</text>
+  <text class="sans in" style="animation-delay:.05s" x="32" y="44" font-size="12" font-weight="600" fill="#71717A">faarrel.my.id</text>
 
-  <text class="in" style="animation-delay:.15s" x="52" y="168" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="-4" fill="#F2F2F2">FAARREL</text>
-  <text class="in" style="animation-delay:.4s" x="56" y="212" font-family="Inter, 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="20" fill="#8E8E93">Graphic Designer, Character Animator, Discord Server Architect &amp; Fullstack Developer.</text>
+  <text class="sans in" style="animation-delay:.15s" x="420" y="118" text-anchor="middle" font-size="17" font-weight="600" fill="#D4D4D8">Hey there, I'm</text>
+  <text class="disp in" style="animation-delay:.3s" x="424" y="232" text-anchor="middle" font-size="132" font-weight="400" letter-spacing="-7.9" fill="#FFFFFF">FAARREL</text>
+  <g class="sans in" style="animation-delay:.5s" font-size="15" font-weight="500" fill="#E0E0E0" text-anchor="middle">
+    <text x="420" y="274">Graphic Designer, Character Animator, Discord Server Architect &amp;</text>
+    <text x="420" y="296">Fullstack Developer.</text>
+  </g>
 
-  <line x1="56" y1="246" x2="1144" y2="246" stroke="#2A2A2E"/>
-  <rect class="sweep" x="56" y="245.25" width="160" height="1.5" fill="url(#sweepG)"/>
-
-  <g clip-path="url(#tick)"><g class="marq"><g><text x="0.0" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#6B6B70">GRAPHIC DESIGN</text><path d="M175 267 Q175 272 180 272 Q175 272 175 277 Q175 272 170 272 Q175 272 175 267Z" fill="#6B6B70"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></path><text x="210.6" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#6B6B70">CHARACTER ANIMATION</text><path d="M435 267 Q435 272 440 272 Q435 272 435 277 Q435 272 430 272 Q435 272 435 267Z" fill="#6B6B70"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.6s" begin="0.9s" repeatCount="indefinite"/></path><text x="470.7" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#6B6B70">DISCORD ARCHITECTURE</text><path d="M705 267 Q705 272 710 272 Q705 272 705 277 Q705 272 700 272 Q705 272 705 267Z" fill="#6B6B70"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.6s" begin="1.8s" repeatCount="indefinite"/></path><text x="740.7" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#6B6B70">FULLSTACK DEVELOPMENT</text><path d="M985 267 Q985 272 990 272 Q985 272 985 277 Q985 272 980 272 Q985 272 985 267Z" fill="#6B6B70"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.6s" begin="2.7s" repeatCount="indefinite"/></path></g><g transform="translate(1020.6 0)"><text x="0.0" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#6B6B70">GRAPHIC DESIGN</text><path d="M175 267 Q175 272 180 272 Q175 272 175 277 Q175 272 170 272 Q175 272 175 267Z" fill="#6B6B70"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></path><text x="210.6" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#6B6B70">CHARACTER ANIMATION</text><path d="M435 267 Q435 272 440 272 Q435 272 435 277 Q435 272 430 272 Q435 272 435 267Z" fill="#6B6B70"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.6s" begin="0.9s" repeatCount="indefinite"/></path><text x="470.7" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#6B6B70">DISCORD ARCHITECTURE</text><path d="M705 267 Q705 272 710 272 Q705 272 705 277 Q705 272 700 272 Q705 272 705 267Z" fill="#6B6B70"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.6s" begin="1.8s" repeatCount="indefinite"/></path><text x="740.7" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#6B6B70">FULLSTACK DEVELOPMENT</text><path d="M985 267 Q985 272 990 272 Q985 272 985 277 Q985 272 980 272 Q985 272 985 267Z" fill="#6B6B70"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.6s" begin="2.7s" repeatCount="indefinite"/></path></g><g transform="translate(2041.2 0)"><text x="0.0" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#6B6B70">GRAPHIC DESIGN</text><path d="M175 267 Q175 272 180 272 Q175 272 175 277 Q175 272 170 272 Q175 272 175 267Z" fill="#6B6B70"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.6s" begin="0.0s" repeatCount="indefinite"/></path><text x="210.6" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#6B6B70">CHARACTER ANIMATION</text><path d="M435 267 Q435 272 440 272 Q435 272 435 277 Q435 272 430 272 Q435 272 435 267Z" fill="#6B6B70"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.6s" begin="0.9s" repeatCount="indefinite"/></path><text x="470.7" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#6B6B70">DISCORD ARCHITECTURE</text><path d="M705 267 Q705 272 710 272 Q705 272 705 277 Q705 272 700 272 Q705 272 705 267Z" fill="#6B6B70"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.6s" begin="1.8s" repeatCount="indefinite"/></path><text x="740.7" y="276" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#6B6B70">FULLSTACK DEVELOPMENT</text><path d="M985 267 Q985 272 990 272 Q985 272 985 277 Q985 272 980 272 Q985 272 985 267Z" fill="#6B6B70"><animate attributeName="opacity" values="0.35;1;0.35" dur="3.6s" begin="2.7s" repeatCount="indefinite"/></path></g></g></g>
-  <rect x="56" y="254" width="1088" height="32" fill="url(#edge)"/>
+  <g clip-path="url(#tick)">
+    <g transform="translate(28 0)">
+      <g class="marq">
+        <use xlink:href="#seq" href="#seq"/>
+        <use xlink:href="#seq" href="#seq" x="1015"/>
+      </g>
+    </g>
+  </g>
+  <rect x="28" y="318" width="784" height="40" fill="url(#edge)"/>
 </svg>
