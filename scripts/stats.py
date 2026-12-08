@@ -84,13 +84,9 @@ def render(u, today=None):
       '.in{animation:rise .9s cubic-bezier(.16,1,.3,1) backwards}'
       '@keyframes grow{from{transform:scaleX(0)}to{transform:none}}'
       '.bar{transform-box:fill-box;transform-origin:left;animation:grow 1.2s cubic-bezier(.65,0,.35,1) backwards}'
-      '@keyframes orbit{to{stroke-dashoffset:-100}}'
-      '.orbit{animation:orbit 6s linear infinite}'
-      '@media (prefers-reduced-motion:reduce){.in,.bar,.orbit{animation:none!important}}'
+      '@media (prefers-reduced-motion:reduce){.in,.bar{animation:none!important}}'
       '</style>')
     a('<rect x="0.5" y="0.5" width="839" height="239" rx="27.5" fill="#161618" stroke="#27272A"/>')
-    a('<rect class="orbit" x="0.5" y="0.5" width="839" height="239" rx="27.5" fill="none" stroke="#FFFFFF" '
-      'stroke-opacity="0.7" stroke-width="1.2" pathLength="100" stroke-dasharray="8 92" stroke-linecap="round"/>')
 
     lbl = 'font-size="10" font-weight="600" letter-spacing="1.4" fill="#71717A"'
     a(f'<text class="sans in" x="32" y="46" {lbl}>GITHUB STATS</text>')
