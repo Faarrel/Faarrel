@@ -12,35 +12,23 @@
 
 <br />
 
-<img src="./assets/sec-live.svg" width="100%" alt="01 Live status" />
+<img src="./assets/sec-live.svg" width="100%" alt="Live status" />
 
 <a href="https://discord.com/users/938045579215380510"><img src="https://lanyard.cnrad.dev/api/938045579215380510?theme=dark&bg=161618&borderColor=27272a&borderRadius=28px&animated=true&showDisplayName=true&hideDiscrim=true&idleMessage=Probably+animating+something" width="440" alt="Faarrel's Discord and Spotify status, live via Lanyard" /></a>
 
 <br /><br />
 
-<img src="./assets/sec-stats.svg" width="100%" alt="02 GitHub activity" />
+<img src="./assets/sec-stats.svg" width="100%" alt="GitHub activity" />
 
 <img src="./assets/stats.svg" width="100%" alt="GitHub contributions, repos, stars, followers and top languages" />
 
 <br /><br />
 
-<img src="./assets/sec-repos.svg" width="100%" alt="03 Selected repos" />
+<img src="./assets/sec-repos.svg" width="100%" alt="Selected repos" />
 
 <a href="https://github.com/Faarrel/Gilira"><img src="./assets/repo-gilira.svg" width="49%" alt="Gilira: web-based queue system" /></a>
 <a href="https://github.com/Faarrel/Kasiramah"><img src="./assets/repo-kasiramah.svg" width="49%" alt="Kasiramah: offline point of sale for small businesses" /></a>
 <a href="https://github.com/Faarrel/Portfolio"><img src="./assets/repo-portfolio.svg" width="49%" alt="Portfolio: source of faarrel.my.id" /></a>
 <a href="https://github.com/Faarrel?tab=repositories"><img src="./assets/repo-all.svg" width="49%" alt="All repositories" /></a>
-
-<sub><a href="https://gilira.pages.dev">Gilira live demo</a> · <a href="https://kasiramah.pages.dev">Kasiramah live demo</a> · <a href="https://faarrel.my.id">faarrel.my.id</a></sub>
-
-<br /><br />
-
-<img src="./assets/sec-stack.svg" width="100%" alt="04 Tools & stack" />
-
-<img src="./assets/stack.svg" width="100%" alt="Tools and stack" />
-
-<br /><br />
-
-<a href="https://faarrel.my.id/"><img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by." /></a>
 
 </div>
